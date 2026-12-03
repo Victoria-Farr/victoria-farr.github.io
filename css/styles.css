@@ -501,7 +501,7 @@ a:visited { color: var(--dark); }
 
 /* BOTTOM: full-width bio section */
 .contact-bio-section {
-    padding: 4rem var(--page-pad) 8rem;
+    padding: 4rem var(--page-pad) 4rem;
     max-width: 1100px;
     margin: 0 auto;
 }
