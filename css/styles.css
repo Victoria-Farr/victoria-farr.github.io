@@ -463,15 +463,94 @@ a:visited { color: var(--dark); }
 }
 
 /* ---- CONTACT PAGE (combined About + Contact) -------------- */
-.contact-mobile-divider { display: none; }
 
-/* Top: 2-col grid — hero image left, services right */
+/* 2-col grid: bio left, image+services right */
 .contact-top {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: var(--grid-gap);
     padding: var(--grid-gap);
     padding-bottom: 0;
+    align-items: start;
+}
+
+/* LEFT: bio text column */
+.contact-bio-col {
+    padding: 3rem 3rem 6rem;
+}
+
+.contact-hiya {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0 0 0.75rem;
+}
+
+.contact-h1 {
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 0 0 1.5rem;
+}
+
+.contact-h1 em {
+    font-style: italic;
+}
+
+.contact-matchstick-inline {
+    height: 28px;
+    width: auto;
+    display: block;
+    margin: 0.25rem 0 1.5rem;
+}
+
+.contact-subhead {
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 1.5rem;
+}
+
+.contact-subhead em {
+    font-style: italic;
+}
+
+.contact-bio {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.8;
+    margin: 0 0 1.25rem;
+}
+
+.contact-sign-off {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.6;
+    margin: 2rem 0 0.5rem;
+}
+
+.contact-detail-value {
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    font-weight: 500;
+    color: var(--dark);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(26,7,5,0.3);
+    padding-bottom: 2px;
+    display: inline-block;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.contact-detail-value:hover {
+    color: var(--coral);
+    border-color: var(--coral);
+}
+
+.contact-detail-value:visited { color: var(--dark); }
+
+/* RIGHT: image stacked above services */
+.contact-image-col {
+    display: flex;
+    flex-direction: column;
 }
 
 .contact-hero {
@@ -488,19 +567,11 @@ a:visited { color: var(--dark); }
 }
 
 .contact-services {
-    padding: 3rem 2rem;
+    padding: 2.5rem 2rem;
 }
 
 .contact-services .section-label {
     margin-bottom: 1.5rem;
-    margin-top: 0;
-}
-
-/* Bottom: full-width bio */
-.contact-bio-section {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 5rem var(--page-pad) 16rem;
 }
 
 .expertise-list {
@@ -685,11 +756,10 @@ a:visited { color: var(--dark); }
     .about-photo { aspect-ratio: 4 / 3; order: -1; }
 
     .contact-top { grid-template-columns: 1fr; }
-    .contact-hero { aspect-ratio: 4 / 3; }
-    .contact-services { padding: 2rem var(--page-pad); }
-    .contact-mobile-divider { display: block; height: 32px; width: auto; margin: 2rem auto; }
-    .contact-bio-section { padding: 2rem var(--page-pad) 6rem; }
-    .contact-bio-section .contact-detail-value { display: block; text-align: center; }
+    .contact-bio-col { padding: 2.5rem var(--page-pad) 1rem; }
+    .contact-image-col { order: -1; }
+    .contact-services { padding: 1.5rem var(--page-pad); }
+    .contact-detail-value { display: block; text-align: center; }
 
     .capabilities-grid { grid-template-columns: 1fr; }
 
