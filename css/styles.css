@@ -465,29 +465,42 @@ a:visited { color: var(--dark); }
 /* ---- CONTACT PAGE (combined About + Contact) -------------- */
 .contact-mobile-divider { display: none; }
 
-.contact-hero {
+/* Top: 2-col grid — hero image left, services right */
+.contact-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--grid-gap);
     padding: var(--grid-gap);
     padding-bottom: 0;
 }
 
+.contact-hero {
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+}
+
 .contact-hero img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
     display: block;
 }
 
-.contact-body {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8rem;
-    padding: 5rem var(--page-pad) 16rem;
-    max-width: 1200px;
-    margin: 0 auto;
-    align-items: start;
+.contact-services {
+    padding: 3rem 2rem;
 }
 
-.contact-left .section-label {
+.contact-services .section-label {
     margin-bottom: 1.5rem;
+    margin-top: 0;
+}
+
+/* Bottom: full-width bio */
+.contact-bio-section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 5rem var(--page-pad) 16rem;
 }
 
 .expertise-list {
@@ -512,10 +525,6 @@ a:visited { color: var(--dark); }
 
 .expertise-list li:last-child {
     border-bottom: none;
-}
-
-.contact-left .section-label {
-    margin-top: 2rem;
 }
 
 .expertise-detail {
@@ -675,11 +684,12 @@ a:visited { color: var(--dark); }
     .about-hero { grid-template-columns: 1fr; gap: 2rem; }
     .about-photo { aspect-ratio: 4 / 3; order: -1; }
 
-    .contact-body { grid-template-columns: 1fr; gap: 3rem; padding: 3rem var(--page-pad) 6rem; }
-    .contact-right { order: 1; }
-    .contact-mobile-divider { order: 2; display: block; height: 32px; width: auto; margin: 0 auto; }
-    .contact-left { order: 3; }
-    .contact-right .contact-detail-value { display: block; text-align: center; }
+    .contact-top { grid-template-columns: 1fr; }
+    .contact-hero { aspect-ratio: 4 / 3; }
+    .contact-services { padding: 2rem var(--page-pad); }
+    .contact-mobile-divider { display: block; height: 32px; width: auto; margin: 2rem auto; }
+    .contact-bio-section { padding: 2rem var(--page-pad) 6rem; }
+    .contact-bio-section .contact-detail-value { display: block; text-align: center; }
 
     .capabilities-grid { grid-template-columns: 1fr; }
 
