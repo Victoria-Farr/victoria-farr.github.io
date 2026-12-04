@@ -549,6 +549,8 @@ a:visited { color: var(--dark); }
 }
 
 .contact-bio em { font-style: italic; }
+.contact-bio b { font-weight: 700; }
+.contact-sign-off b { font-weight: 700; }
 
 .contact-sign-off {
     font-size: 1rem;
