@@ -585,7 +585,7 @@ a:visited { color: var(--dark); }
 
 .expertise-list li {
     font-size: clamp(0.7rem, 1.25vw, 1rem);
-    font-weight: 300;
+    font-weight: 500;
     text-transform: uppercase;
     letter-spacing: .05em;
     line-height: 1.2;
