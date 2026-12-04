@@ -532,14 +532,6 @@ a:visited { color: var(--dark); }
     margin-top: 3rem;
 }
 
-.contact-subhead {
-    font-size: 1rem;
-    font-weight: 300;
-    line-height: 1.4;
-    margin: 0 0 1.75rem;
-}
-
-.contact-subhead em { font-style: italic; }
 
 .contact-bio {
     font-size: 1rem;
