@@ -40,13 +40,10 @@
   <main>
     <div class="work-grid">
 
-      <!-- Tile 1 -->
-      <a href="case-study.html" class="work-tile">
-        <img src="img/project-one-placeholder.png" alt="Soul-First Stationery project">
-        <div class="work-tile-overlay">
-          <p class="work-tile-title">Soul-First Stationery</p>
-          <p class="work-tile-category">Brand Development</p>
-        </div>
+      <!-- Tile 1 — Pebbles -->
+      <a href="case-study.html" class="work-tile work-tile--video">
+        <img src="img/pebbles-thumb.png" alt="Pebbles project">
+        <video src="img/pebbles-thumb.mp4" muted loop playsinline preload="none"></video>
       </a>
 
       <!-- Tile 2 -->
@@ -109,6 +106,14 @@
       <li><a href="https://www.pexels.com/@victoriahfarr/" target="_blank" rel="noopener" aria-label="Pexels"><i class="bi bi-camera"></i></a></li>
     </ul>
   </footer>
+
+  <script>
+    document.querySelectorAll('.work-tile--video').forEach(tile => {
+      const video = tile.querySelector('video');
+      tile.addEventListener('mouseenter', () => { video.play(); });
+      tile.addEventListener('mouseleave', () => { video.pause(); video.currentTime = 0; });
+    });
+  </script>
 
 </body>
 </html>
