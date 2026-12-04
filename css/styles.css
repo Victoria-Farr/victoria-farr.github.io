@@ -491,6 +491,8 @@ a:visited { color: var(--dark); }
     padding: 3.5rem var(--page-pad) 5rem 3rem;
     display: flex;
     flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
 }
 
 .contact-hiya {
@@ -513,7 +515,7 @@ a:visited { color: var(--dark); }
     font-weight: 700;
     line-height: 1.15;
     margin: 0;
-    flex-shrink: 0;
+    min-width: 0;
 }
 
 .contact-h1 em { font-style: italic; }
@@ -522,8 +524,13 @@ a:visited { color: var(--dark); }
     height: 24px;
     width: auto;
     flex: 1;
+    min-width: 0;
     object-fit: contain;
     object-position: left center;
+}
+
+.contact-services-label {
+    margin-top: 3rem;
 }
 
 .contact-subhead {
