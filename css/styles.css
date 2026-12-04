@@ -233,7 +233,7 @@ a:visited { color: var(--dark); }
 }
 
 .work-tile--video:hover img {
-    transform: none;
+    transform: none !important;
 }
 
 .work-tile-overlay {
