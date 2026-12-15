@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Victoria H. Farr — Digital Designer</title>
+  <meta name="description" content="Victoria H. Farr is a digital designer in Virginia Beach. A refreshed portfolio is coming soon.">
   <link rel="icon" type="image/svg+xml" href="img/vf-favicon-matchstick-heart.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,60 +37,25 @@
     </div>
   </header>
 
-  <!-- WORK GRID -->
-  <main>
-    <div class="work-grid">
+  <!-- HOLDING PAGE (temporary, while the portfolio is refreshed; the full homepage lives at preview.html) -->
+  <main class="holding">
+    <div class="holding-inner">
 
-      <!-- Tile 1 — Pebbles -->
-      <a href="case-study.html" class="work-tile work-tile--video">
-        <img src="img/pebbles-thumb.png" alt="Pebbles project">
-        <video src="img/pebbles-thumb.mp4" muted loop playsinline preload="auto"></video>
-      </a>
+      <!-- Image placeholder: swap the div for <img src="images/your-image.jpg" alt="..." class="holding-image"> -->
+      <div class="holding-image" aria-hidden="true"></div>
 
-      <!-- Tile 2 -->
-      <a href="case-study.html" class="work-tile">
-        <img src="img/project-two-placeholder.png" alt="Project Two">
-        <div class="work-tile-overlay">
-          <p class="work-tile-title">Project Two</p>
-          <p class="work-tile-category">Brand Development</p>
-        </div>
-      </a>
-
-      <!-- Tile 3 -->
-      <a href="case-study.html" class="work-tile">
-        <img src="img/project-three-placeholder.png" alt="Project Three">
-        <div class="work-tile-overlay">
-          <p class="work-tile-title">Project Three</p>
-          <p class="work-tile-category">Social Media & Content</p>
-        </div>
-      </a>
-
-      <!-- Tile 4 -->
-      <a href="case-study.html" class="work-tile">
-        <img src="img/project-four-placeholder.png" alt="Project Four">
-        <div class="work-tile-overlay">
-          <p class="work-tile-title">Project Four</p>
-          <p class="work-tile-category">Digital Assets</p>
-        </div>
-      </a>
-
-      <!-- Tile 5 -->
-      <a href="case-study.html" class="work-tile">
-        <img src="img/project-five-placeholder.png" alt="Project Five">
-        <div class="work-tile-overlay">
-          <p class="work-tile-title">Project Five</p>
-          <p class="work-tile-category">Campaign & Event</p>
-        </div>
-      </a>
-
-      <!-- Tile 6 — placeholder for a sixth project -->
-      <a href="case-study.html" class="work-tile">
-        <img src="img/cosmetics.jpg" alt="Project Six">
-        <div class="work-tile-overlay">
-          <p class="work-tile-title">Project Six</p>
-          <p class="work-tile-category">Print & Collateral</p>
-        </div>
-      </a>
+      <div class="holding-copy">
+        <h1 class="holding-hiya">Hiya!</h1>
+        <p class="holding-lede">
+          Thanks for stopping by <i class="bi bi-emoji-smile-fill holding-accent" aria-hidden="true"></i><br>
+          <strong>2026</strong> was a <strong><em>busy</em></strong> year!
+        </p>
+        <p>So my portfolio is getting a proper <span class="holding-accent" aria-hidden="true">&#10022;</span> refresh <span class="holding-accent" aria-hidden="true">&#10022;</span></p>
+        <p>The new one is coming soon, with a few favorite projects front and center.</p>
+        <p>In the meantime, my inbox is always open:<br>
+          <a href="mailto:hiya@victoriahfarr.com" class="holding-email">hiya@victoriahfarr.com</a></p>
+        <p>Doing good work? <strong>Let&rsquo;s get it seen.</strong> <i class="bi bi-heart-fill holding-accent" aria-hidden="true"></i></p>
+      </div>
 
     </div>
   </main>
@@ -106,14 +72,6 @@
       <li><a href="https://www.pexels.com/@victoriahfarr/" target="_blank" rel="noopener" aria-label="Pexels"><i class="bi bi-camera"></i></a></li>
     </ul>
   </footer>
-
-  <script>
-    document.querySelectorAll('.work-tile--video').forEach(tile => {
-      const video = tile.querySelector('video');
-      tile.addEventListener('mouseenter', () => { video.play(); });
-      tile.addEventListener('mouseleave', () => { video.pause(); video.currentTime = 0; });
-    });
-  </script>
 
 </body>
 </html>
