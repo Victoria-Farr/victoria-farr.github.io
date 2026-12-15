@@ -719,8 +719,9 @@ a:visited { color: var(--dark); }
     background-color: var(--coral);
     border-radius: 8px;
     object-fit: cover;
-    max-height: calc(100vh - var(--header-height) - 9rem);
-    min-height: 420px;
+    /* On short windows, shrink the whole image instead of cropping it */
+    max-width: max(320px, calc((100vh - var(--header-height) - 9rem) * 1300 / 1380));
+    margin-inline: auto;
 }
 
 .holding-copy {
@@ -759,5 +760,5 @@ a:visited { color: var(--dark); }
 
 @media (max-width: 768px) {
     .holding-inner { grid-template-columns: 1fr; }
-    .holding-image { aspect-ratio: 4 / 3; max-height: none; min-height: 0; }
+    .holding-image { aspect-ratio: 4 / 3; max-width: none; }
 }
