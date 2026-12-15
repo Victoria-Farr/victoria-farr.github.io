@@ -714,7 +714,8 @@ a:visited { color: var(--dark); }
 
 .holding-image {
     width: 100%;
-    aspect-ratio: 611 / 650;
+    aspect-ratio: 1300 / 1380;
+    height: auto;
     background-color: var(--coral);
     border-radius: 8px;
     object-fit: cover;
