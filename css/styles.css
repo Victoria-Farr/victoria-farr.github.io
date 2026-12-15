@@ -730,7 +730,8 @@ a:visited { color: var(--dark); }
     max-width: 640px;
 }
 
-.holding-copy p { margin: 0 0 1.4em; }
+.holding-copy p { margin: 0 0 1.4em; font-weight: 300; }
+.holding-copy strong { font-weight: 700; }
 .holding-copy p:last-child { margin-bottom: 0; }
 
 .holding-hiya {
